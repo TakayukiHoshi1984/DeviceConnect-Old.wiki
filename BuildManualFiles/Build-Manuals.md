@@ -5,9 +5,13 @@
  * [[AllJoyn|AllJoyn-Build]]
  * [[F-PLUG|F-PLUG-Build]]
  * [[Kadecot|Kadecot-Build]]
+ * [[HVCDevice|HVCDevice-Build]]
+ * [[HVCC2WDevice|HVCC2WDevice-Build]]
+ * [[HVCPDevice|HVCPDevice-Build]]
  * [[Pebble|Pebble-Build]]
  * [[SonyCamera|SonyCamera-Build]]
  * [[SonySW|SonySW-Build]]
+ * [[Sphero|Sphero-Build]]
 
 
 ## 注意事項
