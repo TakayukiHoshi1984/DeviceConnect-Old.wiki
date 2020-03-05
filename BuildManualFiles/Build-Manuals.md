@@ -5,6 +5,7 @@
  * [[AllJoyn|AllJoyn-Build]]
  * [[F-PLUG|F-PLUG-Build]]
  * [[Kadecot|Kadecot-Build]]
+ * [[Hitoe|Hitoe-Build]]
  * [[HVCDevice|HVCDevice-Build]]
  * [[HVCC2WDevice|HVCC2WDevice-Build]]
  * [[HVCPDevice|HVCPDevice-Build]]
