@@ -29,7 +29,7 @@ dConnectDeviceHVCPデバイスプラグインをビルドするためには、mi
 usb-serial-for-androidのGitHubのZIPダウンロードし、解凍したフォルダをそのままdConnectDeviceHVCPに配置してください。
 
 ```
-{レポジトリフォルダ}/dConnectDevicePlugin/dConnectDeviceHVCP/usb-serial-for-android-master
+{レポジトリフォルダ}/dConnectDevicePlugin/dConnectDeviceHVCP/usb-serial-for-android-main
 ```
 
 
@@ -98,4 +98,3 @@ dConnectDeviceHVCPは<br>
 </center>
 
 **※注意：setting.gradleファイルはレポジトリ上の構成でビルドできるように設定されているため、ディレクトリ構造を変えてビルドするときはsetting.gradleファイルを適宜書き換えてください。**<br>
-
