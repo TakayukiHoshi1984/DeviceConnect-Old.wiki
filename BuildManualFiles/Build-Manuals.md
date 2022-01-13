@@ -13,6 +13,15 @@
  * [[SonyCamera|SonyCamera-Build]]
  * [[SonySW|SonySW-Build]]
  * [[Sphero|Sphero-Build]]
+ * [[ChromeCast|ChromeCast-Build]]
+ * [[FaBo|FaBo-Build]]
+ * [[HeartRateDevice|HeartRateDevice-Build]]
+ * [[HOGP|HOGP-Build]]
+ * [[Hue|Hue-Build]]
+ * [[IRKit|IRKit-Build]]
+ * [[AndroidWear|AndroidWear-Build]]
+ * [[Theta|Theta-Build]]
+
 
 
 ## 注意事項
